@@ -1,0 +1,48 @@
+{
+  "version": "0.1.0",
+  "notes": "任务目标数值为游戏内部测试参数，不代表现实实验操作参数。",
+  "tasks": [
+    {
+      "task_id": "T01", "name": "白色屏障",
+      "target_species": "CaCO3", "minimum_amount": 0.010, "required_phase": "s",
+      "environmental_conditions": [], "forbidden_conditions": [], "hold_rounds": 1,
+      "description": "CaCO₃(s) 不少于 0.010 mol，维持在烧杯中 1 回合。",
+      "targets": [{"species": "CaCO3", "minimum_amount": 0.010, "required_phase": "s"}]
+    },
+    {
+      "task_id": "T02", "name": "碳酸氢盐储备",
+      "target_species": "HCO3^-", "minimum_amount": 0.020, "required_phase": "aq",
+      "environmental_conditions": [], "forbidden_conditions": ["heated"], "hold_rounds": 2,
+      "description": "HCO₃⁻ 不少于 0.020 mol，维持 2 回合（加热会触发分解，故禁止加热）。",
+      "targets": [{"species": "HCO3^-", "minimum_amount": 0.020, "required_phase": "aq"}]
+    },
+    {
+      "task_id": "T03", "name": "澄清盐水",
+      "target_species": "Na^+", "minimum_amount": 0.050, "required_phase": "aq",
+      "environmental_conditions": [], "forbidden_conditions": [], "hold_rounds": 1,
+      "require_clear_solution": true,
+      "description": "Na⁺ 和 Cl⁻ 各不少于 0.050 mol，溶液均一无固体，维持 1 回合。",
+      "targets": [
+        {"species": "Na^+", "minimum_amount": 0.050, "required_phase": "aq"},
+        {"species": "Cl^-", "minimum_amount": 0.050, "required_phase": "aq"}
+      ]
+    },
+    {
+      "task_id": "T04", "name": "蓝色沉淀",
+      "target_species": "Cu(OH)2", "minimum_amount": 0.005, "required_phase": "s",
+      "environmental_conditions": [], "forbidden_conditions": [], "hold_rounds": 2,
+      "description": "Cu(OH)₂(s) 不少于 0.005 mol，维持在烧杯中 2 回合。",
+      "targets": [{"species": "Cu(OH)2", "minimum_amount": 0.005, "required_phase": "s"}]
+    },
+    {
+      "task_id": "T05", "name": "沉淀的消失",
+      "target_species": "Ca^2+", "minimum_amount": 0.010, "required_phase": "aq",
+      "environmental_conditions": [], "forbidden_conditions": [], "hold_rounds": 2,
+      "description": "Ca²⁺ 不少于 0.010 mol，且 CaCO₃(s) 不超过 0.001 mol，维持 2 回合。",
+      "targets": [
+        {"species": "Ca^2+", "minimum_amount": 0.010, "required_phase": "aq"},
+        {"species": "CaCO3", "minimum_amount": 0.0, "maximum_amount": 0.001, "required_phase": "s"}
+      ]
+    }
+  ]
+}

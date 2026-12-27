@@ -1,0 +1,223 @@
+{
+  "version": "0.1.0",
+  "notes": "所有反应方程式均经人工配平核验；采用净离子形式，V0.1 对沉淀/中和/气体生成近似完全反应处理。催化剂仅改变速率类别，不改变平衡常数。",
+  "reactions": [
+    {
+      "id": "R01", "equation": "Ca^2+ + CO3^2- -> CaCO3(s)",
+      "reactants": [{"species": "Ca^2+", "coefficient": 1, "phase": "aq"}, {"species": "CO3^2-", "coefficient": 1, "phase": "aq"}],
+      "products": [{"species": "CaCO3", "coefficient": 1, "phase": "s"}],
+      "conditions": {"required": ["aqueous"]},
+      "reaction_type": "precipitation", "rate_class": "fast", "approx_complete": true,
+      "catalyst": null, "equilibrium_constant": null, "risk_level": "normal",
+      "description": "碳酸钙白色沉淀。"
+    },
+    {
+      "id": "R02", "equation": "CO3^2- + CO2(g) + H2O(l) -> 2 HCO3^-",
+      "reactants": [{"species": "CO3^2-", "coefficient": 1, "phase": "aq"}, {"species": "CO2", "coefficient": 1, "phase": "g"}, {"species": "H2O", "coefficient": 1, "phase": "l"}],
+      "products": [{"species": "HCO3^-", "coefficient": 2, "phase": "aq"}],
+      "conditions": {"required": ["aqueous"]},
+      "reaction_type": "acid_base", "rate_class": "fast", "approx_complete": true,
+      "catalyst": null, "equilibrium_constant": null, "risk_level": "normal",
+      "description": "碳酸根吸收二氧化碳生成碳酸氢根。"
+    },
+    {
+      "id": "R03", "equation": "CaCO3(s) + 2 H^+ -> Ca^2+ + CO2(g) + H2O(l)",
+      "reactants": [{"species": "CaCO3", "coefficient": 1, "phase": "s"}, {"species": "H^+", "coefficient": 2, "phase": "aq"}],
+      "products": [{"species": "Ca^2+", "coefficient": 1, "phase": "aq"}, {"species": "CO2", "coefficient": 1, "phase": "g"}, {"species": "H2O", "coefficient": 1, "phase": "l"}],
+      "conditions": {"required": ["aqueous"]},
+      "reaction_type": "acid_solid", "rate_class": "fast", "approx_complete": true,
+      "catalyst": null, "equilibrium_constant": null, "risk_level": "normal",
+      "description": "酸溶解碳酸钙沉淀。"
+    },
+    {
+      "id": "R04", "equation": "CaCO3(s) + CO2(g) + H2O(l) -> Ca^2+ + 2 HCO3^-",
+      "reactants": [{"species": "CaCO3", "coefficient": 1, "phase": "s"}, {"species": "CO2", "coefficient": 1, "phase": "g"}, {"species": "H2O", "coefficient": 1, "phase": "l"}],
+      "products": [{"species": "Ca^2+", "coefficient": 1, "phase": "aq"}, {"species": "HCO3^-", "coefficient": 2, "phase": "aq"}],
+      "conditions": {"required": ["aqueous"]},
+      "reaction_type": "dissolution", "rate_class": "fast", "approx_complete": true,
+      "catalyst": null, "equilibrium_constant": null, "risk_level": "normal",
+      "description": "碳酸钙在二氧化碳作用下转化为可溶性碳酸氢钙。"
+    },
+    {
+      "id": "R05", "equation": "Cu^2+ + 2 OH^- -> Cu(OH)2(s)",
+      "reactants": [{"species": "Cu^2+", "coefficient": 1, "phase": "aq"}, {"species": "OH^-", "coefficient": 2, "phase": "aq"}],
+      "products": [{"species": "Cu(OH)2", "coefficient": 1, "phase": "s"}],
+      "conditions": {"required": ["aqueous"]},
+      "reaction_type": "precipitation", "rate_class": "fast", "approx_complete": true,
+      "catalyst": null, "equilibrium_constant": null, "risk_level": "normal",
+      "description": "生成蓝色氢氧化铜沉淀。"
+    },
+    {
+      "id": "R06", "equation": "Cu(OH)2(s) + 2 H^+ -> Cu^2+ + 2 H2O(l)",
+      "reactants": [{"species": "Cu(OH)2", "coefficient": 1, "phase": "s"}, {"species": "H^+", "coefficient": 2, "phase": "aq"}],
+      "products": [{"species": "Cu^2+", "coefficient": 1, "phase": "aq"}, {"species": "H2O", "coefficient": 2, "phase": "l"}],
+      "conditions": {"required": ["aqueous"]},
+      "reaction_type": "acid_solid", "rate_class": "fast", "approx_complete": true,
+      "catalyst": null, "equilibrium_constant": null, "risk_level": "normal",
+      "description": "酸溶解氢氧化铜沉淀。"
+    },
+    {
+      "id": "R07", "equation": "Ag^+ + Cl^- -> AgCl(s)",
+      "reactants": [{"species": "Ag^+", "coefficient": 1, "phase": "aq"}, {"species": "Cl^-", "coefficient": 1, "phase": "aq"}],
+      "products": [{"species": "AgCl", "coefficient": 1, "phase": "s"}],
+      "conditions": {"required": ["aqueous"]},
+      "reaction_type": "precipitation", "rate_class": "fast", "approx_complete": true,
+      "catalyst": null, "equilibrium_constant": null, "risk_level": "normal",
+      "description": "生成氯化银白色沉淀，可消耗对方所需 Cl⁻。"
+    },
+    {
+      "id": "R08", "equation": "Ba^2+ + SO4^2- -> BaSO4(s)",
+      "reactants": [{"species": "Ba^2+", "coefficient": 1, "phase": "aq"}, {"species": "SO4^2-", "coefficient": 1, "phase": "aq"}],
+      "products": [{"species": "BaSO4", "coefficient": 1, "phase": "s"}],
+      "conditions": {"required": ["aqueous"]},
+      "reaction_type": "precipitation", "rate_class": "fast", "approx_complete": true,
+      "catalyst": null, "equilibrium_constant": null, "risk_level": "normal",
+      "description": "生成硫酸钡白色沉淀。"
+    },
+    {
+      "id": "R09", "equation": "Mg^2+ + 2 OH^- -> Mg(OH)2(s)",
+      "reactants": [{"species": "Mg^2+", "coefficient": 1, "phase": "aq"}, {"species": "OH^-", "coefficient": 2, "phase": "aq"}],
+      "products": [{"species": "Mg(OH)2", "coefficient": 1, "phase": "s"}],
+      "conditions": {"required": ["aqueous"]},
+      "reaction_type": "precipitation", "rate_class": "fast", "approx_complete": true,
+      "catalyst": null, "equilibrium_constant": null, "risk_level": "normal",
+      "description": "生成氢氧化镁沉淀。"
+    },
+    {
+      "id": "R10", "equation": "H^+ + OH^- -> H2O(l)",
+      "reactants": [{"species": "H^+", "coefficient": 1, "phase": "aq"}, {"species": "OH^-", "coefficient": 1, "phase": "aq"}],
+      "products": [{"species": "H2O", "coefficient": 1, "phase": "l"}],
+      "conditions": {"required": ["aqueous"]},
+      "reaction_type": "neutralization", "rate_class": "fast", "approx_complete": true,
+      "catalyst": null, "equilibrium_constant": null, "risk_level": "normal",
+      "description": "强酸强碱中和，生成溶剂水。"
+    },
+    {
+      "id": "R11", "equation": "HCO3^- + H^+ -> CO2(g) + H2O(l)",
+      "reactants": [{"species": "HCO3^-", "coefficient": 1, "phase": "aq"}, {"species": "H^+", "coefficient": 1, "phase": "aq"}],
+      "products": [{"species": "CO2", "coefficient": 1, "phase": "g"}, {"species": "H2O", "coefficient": 1, "phase": "l"}],
+      "conditions": {"required": ["aqueous"]},
+      "reaction_type": "acid_base", "rate_class": "fast", "approx_complete": true,
+      "catalyst": null, "equilibrium_constant": null, "risk_level": "normal",
+      "description": "碳酸氢根遇酸放出二氧化碳并逸出。"
+    },
+    {
+      "id": "R12", "equation": "HCO3^- + OH^- -> CO3^2- + H2O(l)",
+      "reactants": [{"species": "HCO3^-", "coefficient": 1, "phase": "aq"}, {"species": "OH^-", "coefficient": 1, "phase": "aq"}],
+      "products": [{"species": "CO3^2-", "coefficient": 1, "phase": "aq"}, {"species": "H2O", "coefficient": 1, "phase": "l"}],
+      "conditions": {"required": ["aqueous"]},
+      "reaction_type": "acid_base", "rate_class": "fast", "approx_complete": true,
+      "catalyst": null, "equilibrium_constant": null, "risk_level": "normal",
+      "description": "碳酸氢根与碱反应生成碳酸根。"
+    },
+    {
+      "id": "R13", "equation": "CaO(s) + H2O(l) -> Ca^2+ + 2 OH^-",
+      "reactants": [{"species": "CaO", "coefficient": 1, "phase": "s"}, {"species": "H2O", "coefficient": 1, "phase": "l"}],
+      "products": [{"species": "Ca^2+", "coefficient": 1, "phase": "aq"}, {"species": "OH^-", "coefficient": 2, "phase": "aq"}],
+      "conditions": {"required": ["aqueous"]},
+      "reaction_type": "oxide_hydration", "rate_class": "fast", "approx_complete": true,
+      "catalyst": null, "equilibrium_constant": null, "risk_level": "warning",
+      "description": "氧化钙与水反应生成氢氧化钙体系，标记注意风险。"
+    },
+    {
+      "id": "R14", "equation": "CuO(s) + 2 H^+ -> Cu^2+ + H2O(l)",
+      "reactants": [{"species": "CuO", "coefficient": 1, "phase": "s"}, {"species": "H^+", "coefficient": 2, "phase": "aq"}],
+      "products": [{"species": "Cu^2+", "coefficient": 1, "phase": "aq"}, {"species": "H2O", "coefficient": 1, "phase": "l"}],
+      "conditions": {"required": ["aqueous"]},
+      "reaction_type": "acid_solid", "rate_class": "fast", "approx_complete": true,
+      "catalyst": null, "equilibrium_constant": null, "risk_level": "normal",
+      "description": "酸溶解氧化铜。"
+    },
+    {
+      "id": "R15", "equation": "Fe(s) + Cu^2+ -> Fe^2+ + Cu(s)",
+      "reactants": [{"species": "Fe", "coefficient": 1, "phase": "s"}, {"species": "Cu^2+", "coefficient": 1, "phase": "aq"}],
+      "products": [{"species": "Fe^2+", "coefficient": 1, "phase": "aq"}, {"species": "Cu", "coefficient": 1, "phase": "s"}],
+      "conditions": {"required": ["aqueous"]},
+      "reaction_type": "displacement", "rate_class": "fast", "approx_complete": true,
+      "catalyst": null, "equilibrium_constant": null, "risk_level": "normal",
+      "description": "铁置换铜离子，可用于破坏对方 Cu(OH)2 的原料。"
+    },
+    {
+      "id": "R16", "equation": "2 HCO3^- -> CO3^2- + CO2(g) + H2O(l) (heated)",
+      "reactants": [{"species": "HCO3^-", "coefficient": 2, "phase": "aq"}],
+      "products": [{"species": "CO3^2-", "coefficient": 1, "phase": "aq"}, {"species": "CO2", "coefficient": 1, "phase": "g"}, {"species": "H2O", "coefficient": 1, "phase": "l"}],
+      "conditions": {"required": ["aqueous", "heated"]},
+      "reaction_type": "thermal_decomposition", "rate_class": "fast", "approx_complete": true,
+      "catalyst": null, "equilibrium_constant": null, "risk_level": "normal",
+      "description": "加热条件下碳酸氢根分解，可破坏碳酸氢盐储备任务。"
+    },
+    {
+      "id": "R17", "equation": "2 H2O2(aq) -> 2 H2O(l) + O2(g)",
+      "reactants": [{"species": "H2O2", "coefficient": 2, "phase": "aq"}],
+      "products": [{"species": "H2O", "coefficient": 2, "phase": "l"}, {"species": "O2", "coefficient": 1, "phase": "g"}],
+      "conditions": {"required": ["aqueous"], "catalyst": "catalyst_mno2", "catalyst_upgrades_rate": true},
+      "reaction_type": "decomposition", "rate_class": "delayed", "approx_complete": true,
+      "catalyst": "catalyst_mno2", "equilibrium_constant": 1.0e20, "risk_level": "warning",
+      "description": "常温延迟 1 次结算；有 MnO₂ 催化时在当前结算完成。催化剂不改变平衡常数。"
+    },
+    {
+      "id": "R18", "equation": "NH4^+ + OH^- -> NH3(g) + H2O(l) (heated)",
+      "reactants": [{"species": "NH4^+", "coefficient": 1, "phase": "aq"}, {"species": "OH^-", "coefficient": 1, "phase": "aq"}],
+      "products": [{"species": "NH3", "coefficient": 1, "phase": "g"}, {"species": "H2O", "coefficient": 1, "phase": "l"}],
+      "conditions": {"required": ["aqueous", "heated"]},
+      "reaction_type": "acid_base", "rate_class": "fast", "approx_complete": true,
+      "catalyst": null, "equilibrium_constant": null, "risk_level": "warning",
+      "description": "加热下铵根与碱作用，气体按开放容器规则逸出。"
+    },
+    {
+      "id": "R19", "equation": "Fe^2+ + 2 OH^- -> Fe(OH)2(s)",
+      "reactants": [{"species": "Fe^2+", "coefficient": 1, "phase": "aq"}, {"species": "OH^-", "coefficient": 2, "phase": "aq"}],
+      "products": [{"species": "Fe(OH)2", "coefficient": 1, "phase": "s"}],
+      "conditions": {"required": ["aqueous"]},
+      "reaction_type": "precipitation", "rate_class": "fast", "approx_complete": true,
+      "catalyst": null, "equilibrium_constant": null, "risk_level": "normal",
+      "description": "生成氢氧化亚铁沉淀。"
+    },
+    {
+      "id": "R20", "equation": "Zn(s) + 2 H^+ -> Zn^2+ + H2(g)",
+      "reactants": [{"species": "Zn", "coefficient": 1, "phase": "s"}, {"species": "H^+", "coefficient": 2, "phase": "aq"}],
+      "products": [{"species": "Zn^2+", "coefficient": 1, "phase": "aq"}, {"species": "H2", "coefficient": 1, "phase": "g"}],
+      "conditions": {"required": ["aqueous"]},
+      "reaction_type": "displacement", "rate_class": "fast", "approx_complete": true,
+      "catalyst": null, "equilibrium_constant": null, "risk_level": "high_risk",
+      "penalty": "next_round_no_operation",
+      "description": "抽象高风险标签反应：触发后下一轮无法使用操作卡；不提供现实操作指导。"
+    },
+    {
+      "id": "R21", "equation": "Ca^2+ + SO4^2- -> CaSO4(s)",
+      "reactants": [{"species": "Ca^2+", "coefficient": 1, "phase": "aq"}, {"species": "SO4^2-", "coefficient": 1, "phase": "aq"}],
+      "products": [{"species": "CaSO4", "coefficient": 1, "phase": "s"}],
+      "conditions": {"required": ["aqueous"]},
+      "reaction_type": "precipitation", "rate_class": "fast", "approx_complete": true,
+      "catalyst": null, "equilibrium_constant": null, "risk_level": "normal",
+      "description": "微溶硫酸钙，V0.1 近似完全沉淀；与 R01 竞争 Ca²⁺。"
+    },
+    {
+      "id": "R22", "equation": "Zn(s) + Cu^2+ -> Zn^2+ + Cu(s)",
+      "reactants": [{"species": "Zn", "coefficient": 1, "phase": "s"}, {"species": "Cu^2+", "coefficient": 1, "phase": "aq"}],
+      "products": [{"species": "Zn^2+", "coefficient": 1, "phase": "aq"}, {"species": "Cu", "coefficient": 1, "phase": "s"}],
+      "conditions": {"required": ["aqueous"]},
+      "reaction_type": "displacement", "rate_class": "fast", "approx_complete": true,
+      "catalyst": null, "equilibrium_constant": null, "risk_level": "normal",
+      "description": "高中化学简化置换反应：锌置换铜离子；与 R05/R15/R23 竞争 Cu²⁺，按共享反应物需求比例联合分配。"
+    },
+    {
+      "id": "R23", "equation": "Cu^2+ + CO3^2- -> CuCO3(s)",
+      "reactants": [{"species": "Cu^2+", "coefficient": 1, "phase": "aq"}, {"species": "CO3^2-", "coefficient": 1, "phase": "aq"}],
+      "products": [{"species": "CuCO3", "coefficient": 1, "phase": "s"}],
+      "conditions": {"required": ["aqueous"]},
+      "reaction_type": "precipitation", "rate_class": "fast", "approx_complete": true,
+      "catalyst": null, "equilibrium_constant": null, "risk_level": "normal",
+      "description": "V0.1 简化净离子沉淀反应：Cu²⁺ 与 CO₃²⁻ 生成 CuCO₃(s)；与 R05/R15/R22 竞争 Cu²⁺。"
+    },
+    {
+      "id": "R99", "equation": "2 KClO3(s) -> 2 KCl(s) + 3 O2(g) (heated)",
+      "reactants": [{"species": "KClO3", "coefficient": 2, "phase": "s"}],
+      "products": [{"species": "KCl", "coefficient": 2, "phase": "s"}, {"species": "O2", "coefficient": 3, "phase": "g"}],
+      "conditions": {"required": ["heated"]},
+      "reaction_type": "decomposition", "rate_class": "fast", "approx_complete": true,
+      "catalyst": null, "equilibrium_constant": null, "risk_level": "forbidden",
+      "description": "forbidden 反应：系统阻止执行，仅作为抽象风险规则示例。"
+    }
+  ]
+}
